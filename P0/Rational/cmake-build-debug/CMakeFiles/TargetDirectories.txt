@@ -1,0 +1,4 @@
+C:/Users/Martin/OneDrive - Universidade da Coruña/1_GEI/2Q/PRO2/Pract/P0/Rational/cmake-build-debug/CMakeFiles/Rational_struct.dir
+C:/Users/Martin/OneDrive - Universidade da Coruña/1_GEI/2Q/PRO2/Pract/P0/Rational/cmake-build-debug/CMakeFiles/Rational_pointer.dir
+C:/Users/Martin/OneDrive - Universidade da Coruña/1_GEI/2Q/PRO2/Pract/P0/Rational/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Martin/OneDrive - Universidade da Coruña/1_GEI/2Q/PRO2/Pract/P0/Rational/cmake-build-debug/CMakeFiles/rebuild_cache.dir
